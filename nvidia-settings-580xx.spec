@@ -1,7 +1,7 @@
 %global appname nvidia-settings
 Name:           %{appname}-580xx
 Epoch:          3
-Version:        580.196.07
+Version:        580.196.11
 Release:        1%{?dist}
 Summary:        Configure the NVIDIA graphics driver
 
@@ -128,6 +128,9 @@ appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/%{name}.appdat
 
 
 %changelog
+* Tue Dec 01 2026 Sérgio Basto <sergio@serjux.com> - 3:580.196.11-1
+- Update nvidia-settings-580xx to 580.196.11
+
 * Thu Oct 22 2026 Sérgio Basto <sergio@serjux.com> - 3:580.196.07-1
 - Update nvidia-settings-580xx to 580.196.07
 
